@@ -1,0 +1,11 @@
+# Ignore all .exe files anywhere
+*.exe
+
+# Ignore .cph folder (used by Competitive Programming Helper)
+.cph/
+
+# Ignore .vscode folder (VS Code settings)
+.vscode/
+
+# Ignore .exe files inside output folder
+output/*.exe
